@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>something special</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 150px;
+            font-family: Arial;
+            background-color: #f9f9f9;
+        }
+        #clickBox {
+            background-color: green;
+            color: white;
+            padding: 25px 50px;
+            font-size: 24px;
+            font-weight: bold;
+            border-radius: 15px;
+            display: inline-block;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #clickBox:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="clickBox" onclick="showMessage()">CLICK ME</div>
+
+    <script>
+        function showMessage() {
+            const box = document.getElementById("clickBox");
+            box.innerText = "ADVANCE HAPPY RAKSHABANDHAN";
+            box.style.backgroundColor = "#ff69b4"; // pink color
+        }
+    </script>
+
+</body>
+</html>
